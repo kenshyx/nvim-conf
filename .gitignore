@@ -1,0 +1,26 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+.vscode/
+.idea/
+
+
+parser/
+
+# Swap / undo / backup
+*.swp
+*.swo
+*.bak
+*.tmp
+undo/
+shada/
+
+lazy/
+plugin/
+packer_compiled.lua
